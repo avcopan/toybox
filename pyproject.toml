@@ -20,6 +20,7 @@ ipykernel = "*"
 numpy = "*"
 scipy = "*"
 pydantic = "*"
+jupyter = ">=1.1.1,<2"
 
 [tool.pixi.pypi-dependencies]
 toybox = { path = ".", editable = true }
